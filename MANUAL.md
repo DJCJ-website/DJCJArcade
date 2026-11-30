@@ -47,10 +47,17 @@ and drag DJCJ Arcade into your Applications folder. The app is signed and notari
 it opens normally. macOS still asks you to confirm the first time you run anything
 downloaded from the internet, which is expected and not specific to this app.
 
-There are three downloads. The plain one is universal, running natively on both Apple
-Silicon and Intel Macs, so if you're not sure which to pick, pick that one. The Apple
-Silicon and Intel downloads are smaller, each holding only the version for that kind of
-Mac.
+It's a single download that runs natively on both Apple Silicon and Intel Macs.
+
+### Updating
+
+Choose **DJCJ Arcade → Check for Updates** to see whether there's a newer version, and to
+install it from inside the app. DJCJ Arcade can also check once a day, if you say yes when
+it asks. You can change that at any time in Settings → General. Nothing is installed unless
+you say so, and your libraries and settings are kept.
+
+Versions before 1.2.2 can't update themselves, so to move on from one of those, download
+the latest version the way you did the first time.
 
 ### On an Intel Mac
 
@@ -472,9 +479,10 @@ shows you exactly which files it needs, which ones were found, where each one wa
 and whether MAME itself considers the result good. The Setup Wizard's Check What You Have
 step runs both audits for you, one after the other.
 
-A cartridge based system like the Atari 2600 or the Genesis doesn't really have a ROM to
-verify the way an arcade board does, so its availability comes from whether you own real
-software for it instead.
+A cartridge based system like the Atari 2600 or the Genesis has no ROM of its own, so there's
+nothing it could be missing. It always shows as Available, whether or not you have software
+for it, and its details channel says whether any software was found. A few systems, like the
+Super Nintendo, have a part inside that does need a ROM, and those show as Missing without it.
 
 ## Collections
 

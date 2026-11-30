@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.2.2 - 2026-11-29
+
+Updates from inside the app, and a fix for consoles that need no ROMs.
+
+- DJCJ Arcade can now update itself. Choose Check for Updates in the DJCJ Arcade menu, or
+  let it check once a day, which it asks about first. Nothing is installed unless you say
+  so. This version still has to be downloaded by hand; the ones after it won't
+- DJCJ Arcade is now a single download that runs natively on both Apple Silicon and Intel
+  Macs. If you have one of the separate versions, just install this one over it
+- About 130 machines that need no ROM files of their own, such as the Atari 2600, Genesis,
+  and NES, now show as Available whether or not you have software for them. Before, they
+  showed as Missing until some was found. Machine Details says when a machine needs no
+  files, and whether any software was found for it
+- A few systems that have a part inside needing a ROM, such as the Super Nintendo, now
+  show as Missing without it, even if you have software for them
+
 ## 1.2.1 - 2026-10-29
 
 Fixes for libraries and HBMAME.

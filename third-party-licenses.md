@@ -38,6 +38,13 @@ International license (CC BY-SA 4.0)**. It is used unchanged.
 RetroArch is a project of Libretro. DJCJ Arcade is not affiliated with or endorsed by it; the
 logo only marks the settings that launch games in RetroArch.
 
+## Sparkle
+
+MIT licensed, with a few components under their own permissive licenses; the full text is in
+its LICENSE file. <https://github.com/sparkle-project/Sparkle>
+
+Used for in-app updates.
+
 ## ZIPFoundation
 
 MIT licensed. <https://github.com/weichsel/ZIPFoundation>
